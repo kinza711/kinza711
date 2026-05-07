@@ -10,7 +10,7 @@ As a MERN Stack Developer with a focus on AI integration, I combine React.js, No
 
 📚 Built an LMS — with quiz engine, role-based access, and AI Study Assistant
 
-🤖 Built a RAG Portfolio Chatbot — using OpenAI embeddings, no vector DB, plain .txt knowledge base
+🤖 Built a RAG Personal Chatbot — using OpenAI embeddings, no vector DB, plain .txt knowledge base
 
 🎓 BS Computer Science — Virtual University of Pakistan (2024)
 
