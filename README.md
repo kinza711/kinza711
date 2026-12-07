@@ -13,12 +13,11 @@
   Building production-ready web applications
   and intelligent AI-powered solutions.
 </p>
-
-
+ <br/> <br/> <br/>
 
 
 # 💫 About Me:
-<br><br>I'm an AI-powered full-stack developer with a BS in Computer Science from Virtual University of Pakistan, specializing in building web applications and integrating AI/LLM capabilities into real products.<br><br>🚀 Building AI apps with Next.js, NestJS, PostgreSQL, OpenAI, RAG, and AWS managed services<br>🌱 Exploring AI agents and workflows<br>🏅 AWS Certified AI Practitioner<br>🤝 Open to freelance, onsite, and remote roles
+<br>I'm an AI-powered full-stack developer with a BS in Computer Science from Virtual University of Pakistan, specializing in building web applications and integrating AI/LLM capabilities into real products.<br><br>🚀 Building AI apps with Next.js, NestJS, PostgreSQL, OpenAI, RAG, and AWS managed services<br>🌱 Exploring AI agents and workflows<br>🏅 AWS Certified AI Practitioner<br>🤝 Open to freelance, onsite, and remote roles
 
 
 ## 🌐 Socials:
